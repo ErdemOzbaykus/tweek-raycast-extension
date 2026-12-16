@@ -40,6 +40,39 @@ declare namespace Preferences {
   export type CreateTask = ExtensionPreferences & {}
 }
 
+declare namespace Preferences {
+  namespace Widgets {
+    export type TodayTasks = ExtensionPreferences & {
+  /** Calendar Name or ID - Override the default calendar for this widget. */
+  "widgetCalendar": string,
+  /** Task Scope - Which dated tasks to show in the widget. */
+  "scope": "today_and_overdue" | "today_only" | "this_week" | "upcoming_7_days",
+  /** Layout - Display tasks as compact rows or cards. */
+  "layout": "rows" | "tiles",
+  /** Completed Tasks - Include completed tasks in the widget list. */
+  "showCompleted": boolean
+}
+    export type TaskOverview = ExtensionPreferences & {
+  /** Calendar Name or ID - Override the default calendar for this widget. */
+  "widgetCalendar": string
+}
+    export type SomedayTasks = ExtensionPreferences & {
+  /** Calendar Name or ID - Override the default calendar for this widget. */
+  "widgetCalendar": string,
+  /** Someday List Name or ID - Optional specific Someday list name or ID. Leave empty to include all visible lists. */
+  "somedayList": string,
+  /** Layout - Display Someday tasks as tiles or rows. */
+  "layout": "tiles" | "rows"
+}
+    export type ActivityTrend = ExtensionPreferences & {
+  /** Calendar Name or ID - Override the default calendar for this widget. */
+  "widgetCalendar": string,
+  /** Daily Goal - Target completed tasks per day (drawn as a dashed reference line; 0 to hide). */
+  "dailyGoal": string
+}
+  }
+}
+
 declare namespace Arguments {
   /** Arguments passed to the `dashboard` command */
   export type Dashboard = {}
