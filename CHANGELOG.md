@@ -1,6 +1,12 @@
 # Tweek Task Manager Changelog
 
-## [Initial Version] - {PR_MERGE_DATE}
+## [Monthly Calendar] - 2026-10-09
+
+- **Monthly Calendar View**: New month grid in the Dashboard (`⌘ + ⌥ + M`) with color-coded task dots per day, month navigation, calendar switcher, and per-day task management.
+- **Preference**: New `Dashboard View` toggle to open the Dashboard as the monthly calendar by default.
+- **Renamed Command**: `Ask Tweek` is now `Summarize My Tasks (AI)` to distinguish it from Raycast's built-in `Ask Tweek Task Manager` AI Chat entry.
+
+## [Initial Version] - 2026-10-06
 
 - **Dashboard Command**: View Today's tasks, Upcoming weekly schedule, Overdue tasks, and Someday lists with instant Calendar switcher.
 - **Raycast AI Integration (`@tweek` & `Ask Tweek`)**: Native AI tools (`get-calendars`, `get-tasks`, `create-task`, `update-task`, `complete-task`, `delete-task`) and `Ask Tweek` command.
